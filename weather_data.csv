@@ -1,142 +1,142 @@
 zip_code,city,date,max_temp_f,min_temp_f,condition
-90045,Los Angeles,2026-12-23,59.5,42.0,Sunny
-90045,Los Angeles,2026-12-24,62.0,45.3,Sunny
-90045,Los Angeles,2026-12-25,62.5,45.6,Sunny
-10001,New York,2026-12-23,58.3,40.0,Patchy rain nearby
-10001,New York,2026-12-24,61.1,51.9,Light rain
-10001,New York,2026-12-25,50.4,33.4,Sunny
-60601,Chicago,2026-12-23,55.6,32.7,Light drizzle
-60601,Chicago,2026-12-24,29.4,22.9,Blowing snow
-60601,Chicago,2026-12-25,35.6,22.2,Sunny
-98101,Seattle,2026-12-23,41.0,35.1,Patchy rain nearby
-98101,Seattle,2026-12-24,43.8,40.8,Light rain
-98101,Seattle,2026-12-25,46.6,38.2,Patchy rain nearby
-33101,Miami,2026-12-23,79.4,75.6,Patchy rain nearby
-33101,Miami,2026-12-24,82.1,76.6,Patchy rain nearby
-33101,Miami,2026-12-25,70.7,58.8,Cloudy
-77001,Houston,2026-12-23,66.7,44.8,Sunny
-77001,Houston,2026-12-24,51.7,42.0,Sunny
-77001,Houston,2026-12-25,60.8,41.4,Sunny
-85001,Phoenix,2026-12-23,52.2,40.2,Sunny
-85001,Phoenix,2026-12-24,53.8,37.2,Sunny
-85001,Phoenix,2026-12-25,61.1,39.5,Sunny
-19101,Philadelphia,2026-12-23,61.2,38.1,Patchy rain nearby
-19101,Philadelphia,2026-12-24,63.6,46.8,Moderate rain
-19101,Philadelphia,2026-12-25,45.4,32.9,Sunny
-30301,Atlanta,2026-12-23,64.7,52.9,Light drizzle
-30301,Atlanta,2026-12-24,62.2,33.4,Patchy rain nearby
-30301,Atlanta,2026-12-25,44.5,29.6,Sunny
-55401,Minneapolis,2026-12-23,31.7,16.9,Heavy snow
-55401,Minneapolis,2026-12-24,16.3,12.1,Blizzard
-55401,Minneapolis,2026-12-25,29.2,9.2,Sunny
-80201,Denver,2026-12-23,23.6,16.7,Light freezing rain
-80201,Denver,2026-12-24,39.4,16.5,Sunny
-80201,Denver,2026-12-25,49.4,31.3,Cloudy
-94102,San Francisco,2026-12-23,52.4,41.8,Overcast
-94102,San Francisco,2026-12-24,55.8,43.9,Overcast
-94102,San Francisco,2026-12-25,52.9,46.3,Partly Cloudy
-78201,San Antonio,2026-12-23,60.8,42.9,Sunny
-78201,San Antonio,2026-12-24,56.1,37.8,Sunny
-78201,San Antonio,2026-12-25,60.6,36.8,Sunny
-02101,Boston,2026-12-23,51.1,34.7,Overcast
-02101,Boston,2026-12-24,60.5,52.0,Moderate rain
-02101,Boston,2026-12-25,60.7,33.7,Sunny
-48201,Detroit,2026-12-23,54.5,44.6,Light rain
-48201,Detroit,2026-12-24,54.8,27.2,Partly Cloudy
-48201,Detroit,2026-12-25,30.8,24.5,Partly Cloudy
-97201,Portland,2026-12-23,44.7,37.3,Overcast
-97201,Portland,2026-12-24,46.8,41.4,Light rain
-97201,Portland,2026-12-25,47.8,40.4,Patchy rain nearby
-70112,New Orleans,2026-12-23,71.8,53.4,Light rain shower
-70112,New Orleans,2026-12-24,51.4,42.8,Sunny
-70112,New Orleans,2026-12-25,52.4,41.1,Sunny
-89101,Las Vegas,2026-12-23,44.9,31.0,Sunny
-89101,Las Vegas,2026-12-24,46.3,31.3,Cloudy
-89101,Las Vegas,2026-12-25,51.8,34.6,Sunny
-84101,Salt Lake City,2026-12-23,22.4,11.7,Sunny
-84101,Salt Lake City,2026-12-24,30.7,13.4,Partly Cloudy
-84101,Salt Lake City,2026-12-25,34.3,24.5,Overcast
-46201,Indianapolis,2026-12-23,56.3,42.8,Light rain shower
-46201,Indianapolis,2026-12-24,38.9,26.7,Light freezing rain
-46201,Indianapolis,2026-12-25,36.0,23.9,Partly Cloudy
-28201,Charlotte,2026-12-23,63.1,49.9,Light rain
-28201,Charlotte,2026-12-24,64.9,40.9,Light rain
-28201,Charlotte,2026-12-25,43.4,31.8,Sunny
-37201,Nashville,2026-12-23,62.7,43.9,Patchy rain nearby
-37201,Nashville,2026-12-24,41.0,30.7,Sunny
-37201,Nashville,2026-12-25,43.7,27.8,Sunny
-73101,Oklahoma City,2026-12-23,47.3,30.1,Blowing snow
-73101,Oklahoma City,2026-12-24,42.9,27.6,Sunny
-73101,Oklahoma City,2026-12-25,53.0,32.8,Sunny
-87101,Albuquerque,2026-12-23,29.1,21.8,Sunny
-87101,Albuquerque,2026-12-24,36.9,19.0,Sunny
-87101,Albuquerque,2026-12-25,41.0,24.6,Partly Cloudy
-50301,Des Moines,2026-12-23,33.7,18.4,Blizzard
-50301,Des Moines,2026-12-24,19.6,14.3,Sunny
-50301,Des Moines,2026-12-25,30.4,10.5,Sunny
-66101,Kansas City,2026-12-23,41.0,22.9,Blizzard
-66101,Kansas City,2026-12-24,29.6,21.7,Sunny
-66101,Kansas City,2026-12-25,43.6,24.0,Cloudy
-68101,Omaha,2026-12-23,35.8,21.0,Blizzard
-68101,Omaha,2026-12-24,28.4,18.4,Sunny
-68101,Omaha,2026-12-25,42.0,19.8,Partly Cloudy
-72201,Little Rock,2026-12-23,59.8,34.4,Sunny
-72201,Little Rock,2026-12-24,42.6,30.5,Sunny
-72201,Little Rock,2026-12-25,53.2,30.0,Sunny
-53201,Milwaukee,2026-12-23,53.5,34.3,Patchy rain nearby
-53201,Milwaukee,2026-12-24,29.8,19.4,Blowing snow
-53201,Milwaukee,2026-12-25,33.3,17.7,Cloudy
-61601,Peoria,2026-12-23,56.8,26.0,Light rain shower
-61601,Peoria,2026-12-24,26.7,23.0,Blowing snow
-61601,Peoria,2026-12-25,37.8,22.8,Sunny
-64101,Kansas City,2026-12-23,41.3,23.0,Blizzard
-64101,Kansas City,2026-12-24,29.8,21.9,Sunny
-64101,Kansas City,2026-12-25,43.8,24.3,Sunny
-23219,Richmond,2026-12-23,68.0,45.0,Mist
-23219,Richmond,2026-12-24,66.1,47.8,Light rain
-23219,Richmond,2026-12-25,46.2,34.3,Sunny
-37501,Memphis,2026-12-23,61.4,35.8,Patchy rain nearby
-37501,Memphis,2026-12-24,40.4,30.2,Sunny
-37501,Memphis,2026-12-25,48.6,29.7,Sunny
-40201,Louisville,2026-12-23,60.8,49.5,Light rain shower
-40201,Louisville,2026-12-24,45.0,29.8,Cloudy
-40201,Louisville,2026-12-25,39.8,27.4,Sunny
-45201,Cincinnati,2026-12-23,59.9,47.4,Light rain shower
-45201,Cincinnati,2026-12-24,52.1,29.4,Partly Cloudy
-45201,Cincinnati,2026-12-25,36.9,25.8,Sunny
-54601,La Crosse,2026-12-23,35.7,20.8,Heavy freezing drizzle
-54601,La Crosse,2026-12-24,20.3,12.0,Moderate snow
-54601,La Crosse,2026-12-25,28.8,10.2,Sunny
-57101,Sioux Falls,2026-12-23,27.8,16.2,Blowing snow
-57101,Sioux Falls,2026-12-24,23.9,13.4,Sunny
-57101,Sioux Falls,2026-12-25,41.2,17.9,Overcast
-59101,Billings,2026-12-23,25.0,12.5,Sunny
-59101,Billings,2026-12-24,34.3,13.8,Sunny
-59101,Billings,2026-12-25,40.3,26.0,Partly Cloudy
-63101,Saint Louis,2026-12-23,60.2,28.0,Patchy rain nearby
-63101,Saint Louis,2026-12-24,32.7,26.0,Overcast
-63101,Saint Louis,2026-12-25,46.7,27.1,Sunny
-65101,Jefferson City,2026-12-23,57.3,25.3,Blowing snow
-65101,Jefferson City,2026-12-24,32.4,24.1,Sunny
-65101,Jefferson City,2026-12-25,48.7,24.3,Partly Cloudy
-83701,Boise,2026-12-23,32.6,21.2,Sunny
-83701,Boise,2026-12-24,39.5,27.8,Patchy rain nearby
-83701,Boise,2026-12-25,41.9,31.3,Partly Cloudy
-92101,San Diego,2026-12-23,61.2,43.0,Sunny
-92101,San Diego,2026-12-24,65.3,43.2,Sunny
-92101,San Diego,2026-12-25,64.4,46.0,Sunny
-93401,San Luis Obispo,2026-12-23,57.8,33.3,Sunny
-93401,San Luis Obispo,2026-12-24,58.8,34.9,Overcast
-93401,San Luis Obispo,2026-12-25,61.8,45.8,Patchy rain nearby
-95814,Sacramento,2026-12-23,48.4,33.7,Sunny
-95814,Sacramento,2026-12-24,50.3,38.4,Overcast
-95814,Sacramento,2026-12-25,50.6,41.6,Partly Cloudy
-96801,Honolulu,2026-12-23,75.9,65.8,Patchy rain nearby
-96801,Honolulu,2026-12-24,76.3,66.6,Patchy rain nearby
-96801,Honolulu,2026-12-25,73.6,67.2,Light drizzle
-99501,Anchorage,2026-12-23,29.2,19.8,Moderate snow
-99501,Anchorage,2026-12-24,26.6,16.5,Overcast
-99501,Anchorage,2026-12-25,16.1,13.7,Overcast
-32801,Orlando,2026-12-23,79.7,66.0,Patchy rain nearby
-32801,Orlando,2026-12-24,81.6,52.9,Light rain shower
-32801,Orlando,2026-12-25,52.1,44.9,Overcast
+90045,Los Angeles,2026-12-24,62.8,44.7,Sunny
+90045,Los Angeles,2026-12-25,62.9,45.5,Sunny
+90045,Los Angeles,2026-12-26,67.7,49.1,Sunny
+10001,New York,2026-12-24,61.2,55.2,Light rain
+10001,New York,2026-12-25,51.9,33.7,Sunny
+10001,New York,2026-12-26,43.5,31.9,Sunny
+60601,Chicago,2026-12-24,27.7,22.5,Blowing snow
+60601,Chicago,2026-12-25,35.4,21.9,Sunny
+60601,Chicago,2026-12-26,42.0,35.4,Overcast
+98101,Seattle,2026-12-24,44.6,40.6,Light rain
+98101,Seattle,2026-12-25,47.2,37.4,Patchy rain nearby
+98101,Seattle,2026-12-26,43.0,37.8,Light drizzle
+33101,Miami,2026-12-24,82.8,74.8,Patchy rain nearby
+33101,Miami,2026-12-25,68.2,57.4,Cloudy
+33101,Miami,2026-12-26,72.5,59.1,Overcast
+77001,Houston,2026-12-24,49.8,40.4,Sunny
+77001,Houston,2026-12-25,59.2,40.1,Sunny
+77001,Houston,2026-12-26,67.3,53.7,Sunny
+85001,Phoenix,2026-12-24,53.8,36.8,Sunny
+85001,Phoenix,2026-12-25,60.9,39.1,Sunny
+85001,Phoenix,2026-12-26,65.8,42.9,Sunny
+19101,Philadelphia,2026-12-24,64.1,45.8,Light rain
+19101,Philadelphia,2026-12-25,43.6,33.3,Sunny
+19101,Philadelphia,2026-12-26,45.3,30.9,Sunny
+30301,Atlanta,2026-12-24,62.2,33.3,Light rain shower
+30301,Atlanta,2026-12-25,44.6,29.2,Sunny
+30301,Atlanta,2026-12-26,51.3,31.4,Overcast
+55401,Minneapolis,2026-12-24,15.2,10.5,Moderate snow
+55401,Minneapolis,2026-12-25,29.9,7.1,Partly Cloudy
+55401,Minneapolis,2026-12-26,29.8,17.5,Overcast
+80201,Denver,2026-12-24,38.4,15.0,Sunny
+80201,Denver,2026-12-25,48.6,31.1,Cloudy
+80201,Denver,2026-12-26,42.3,29.5,Sunny
+94102,San Francisco,2026-12-24,56.0,44.4,Overcast
+94102,San Francisco,2026-12-25,56.1,48.7,Overcast
+94102,San Francisco,2026-12-26,58.3,48.9,Sunny
+78201,San Antonio,2026-12-24,55.9,35.6,Sunny
+78201,San Antonio,2026-12-25,60.2,36.4,Sunny
+78201,San Antonio,2026-12-26,69.6,46.6,Sunny
+02101,Boston,2026-12-24,60.5,50.6,Moderate rain
+02101,Boston,2026-12-25,60.5,33.8,Sunny
+02101,Boston,2026-12-26,43.3,31.7,Sunny
+48201,Detroit,2026-12-24,53.9,27.3,Cloudy
+48201,Detroit,2026-12-25,31.2,24.5,Partly Cloudy
+48201,Detroit,2026-12-26,40.8,31.7,Overcast
+97201,Portland,2026-12-24,46.7,42.5,Light rain
+97201,Portland,2026-12-25,47.8,40.7,Patchy rain nearby
+97201,Portland,2026-12-26,44.9,40.8,Light drizzle
+70112,New Orleans,2026-12-24,50.9,42.6,Sunny
+70112,New Orleans,2026-12-25,51.5,40.5,Sunny
+70112,New Orleans,2026-12-26,60.1,43.4,Sunny
+89101,Las Vegas,2026-12-24,46.3,30.5,Overcast
+89101,Las Vegas,2026-12-25,52.5,33.8,Sunny
+89101,Las Vegas,2026-12-26,54.3,36.6,Sunny
+84101,Salt Lake City,2026-12-24,30.5,14.0,Sunny
+84101,Salt Lake City,2026-12-25,35.0,26.6,Light snow
+84101,Salt Lake City,2026-12-26,35.9,21.6,Partly Cloudy
+46201,Indianapolis,2026-12-24,38.2,25.8,Light freezing rain
+46201,Indianapolis,2026-12-25,36.0,24.4,Sunny
+46201,Indianapolis,2026-12-26,44.5,33.9,Overcast
+28201,Charlotte,2026-12-24,64.2,42.1,Light drizzle
+28201,Charlotte,2026-12-25,42.4,31.1,Sunny
+28201,Charlotte,2026-12-26,47.8,30.3,Overcast
+37201,Nashville,2026-12-24,41.1,30.4,Partly Cloudy
+37201,Nashville,2026-12-25,43.5,28.7,Sunny
+37201,Nashville,2026-12-26,50.2,34.0,Cloudy
+73101,Oklahoma City,2026-12-24,42.0,26.2,Sunny
+73101,Oklahoma City,2026-12-25,52.9,32.2,Sunny
+73101,Oklahoma City,2026-12-26,50.5,39.5,Sunny
+87101,Albuquerque,2026-12-24,36.9,19.4,Sunny
+87101,Albuquerque,2026-12-25,40.8,24.6,Partly Cloudy
+87101,Albuquerque,2026-12-26,44.4,28.7,Sunny
+50301,Des Moines,2026-12-24,19.3,13.0,Sunny
+50301,Des Moines,2026-12-25,32.0,10.2,Sunny
+50301,Des Moines,2026-12-26,31.8,18.8,Overcast
+66101,Kansas City,2026-12-24,30.0,21.2,Sunny
+66101,Kansas City,2026-12-25,43.7,22.8,Sunny
+66101,Kansas City,2026-12-26,42.5,30.3,Partly Cloudy
+68101,Omaha,2026-12-24,29.2,20.0,Sunny
+68101,Omaha,2026-12-25,44.7,19.3,Sunny
+68101,Omaha,2026-12-26,39.9,30.9,Overcast
+72201,Little Rock,2026-12-24,40.3,30.8,Sunny
+72201,Little Rock,2026-12-25,52.8,29.1,Sunny
+72201,Little Rock,2026-12-26,59.4,40.0,Cloudy
+53201,Milwaukee,2026-12-24,27.4,19.0,Blowing snow
+53201,Milwaukee,2026-12-25,33.7,18.5,Cloudy
+53201,Milwaukee,2026-12-26,39.5,30.6,Overcast
+61601,Peoria,2026-12-24,28.2,22.8,Blowing snow
+61601,Peoria,2026-12-25,37.4,22.4,Sunny
+61601,Peoria,2026-12-26,45.5,34.5,Overcast
+64101,Kansas City,2026-12-24,30.0,21.5,Sunny
+64101,Kansas City,2026-12-25,43.9,23.3,Sunny
+64101,Kansas City,2026-12-26,42.9,30.5,Partly Cloudy
+23219,Richmond,2026-12-24,66.1,47.1,Light rain
+23219,Richmond,2026-12-25,44.6,34.3,Sunny
+23219,Richmond,2026-12-26,48.9,30.2,Sunny
+37501,Memphis,2026-12-24,38.5,30.1,Sunny
+37501,Memphis,2026-12-25,47.9,29.3,Sunny
+37501,Memphis,2026-12-26,55.2,38.5,Cloudy
+40201,Louisville,2026-12-24,45.1,29.1,Overcast
+40201,Louisville,2026-12-25,39.5,27.8,Sunny
+40201,Louisville,2026-12-26,47.8,35.1,Overcast
+45201,Cincinnati,2026-12-24,51.1,28.8,Partly Cloudy
+45201,Cincinnati,2026-12-25,36.8,26.5,Sunny
+45201,Cincinnati,2026-12-26,46.3,33.0,Overcast
+54601,La Crosse,2026-12-24,18.8,13.3,Light snow
+54601,La Crosse,2026-12-25,30.5,11.7,Sunny
+54601,La Crosse,2026-12-26,34.1,18.2,Overcast
+57101,Sioux Falls,2026-12-24,23.9,14.1,Sunny
+57101,Sioux Falls,2026-12-25,43.8,18.2,Cloudy
+57101,Sioux Falls,2026-12-26,40.5,28.7,Sunny
+59101,Billings,2026-12-24,34.5,13.4,Sunny
+59101,Billings,2026-12-25,40.8,26.5,Cloudy
+59101,Billings,2026-12-26,39.0,21.9,Partly Cloudy
+63101,Saint Louis,2026-12-24,34.1,26.4,Sunny
+63101,Saint Louis,2026-12-25,46.4,27.0,Sunny
+63101,Saint Louis,2026-12-26,48.9,38.0,Overcast
+65101,Jefferson City,2026-12-24,33.9,23.9,Sunny
+65101,Jefferson City,2026-12-25,49.2,23.9,Sunny
+65101,Jefferson City,2026-12-26,50.4,36.2,Patchy rain nearby
+83701,Boise,2026-12-24,39.7,26.1,Overcast
+83701,Boise,2026-12-25,40.4,30.7,Sunny
+83701,Boise,2026-12-26,39.5,30.9,Cloudy
+92101,San Diego,2026-12-24,65.4,42.5,Sunny
+92101,San Diego,2026-12-25,64.9,46.8,Sunny
+92101,San Diego,2026-12-26,70.9,47.1,Sunny
+93401,San Luis Obispo,2026-12-24,58.1,34.6,Overcast
+93401,San Luis Obispo,2026-12-25,60.6,46.6,Sunny
+93401,San Luis Obispo,2026-12-26,62.3,46.8,Patchy rain nearby
+95814,Sacramento,2026-12-24,51.0,39.0,Overcast
+95814,Sacramento,2026-12-25,52.0,44.0,Patchy rain nearby
+95814,Sacramento,2026-12-26,52.7,44.5,Patchy rain nearby
+96801,Honolulu,2026-12-24,76.7,67.4,Patchy rain nearby
+96801,Honolulu,2026-12-25,73.4,67.5,Light drizzle
+96801,Honolulu,2026-12-26,74.6,66.8,Patchy rain nearby
+99501,Anchorage,2026-12-24,24.4,15.4,Overcast
+99501,Anchorage,2026-12-25,15.6,13.4,Overcast
+99501,Anchorage,2026-12-26,17.1,7.6,Partly Cloudy
+32801,Orlando,2026-12-24,80.9,53.3,Light rain shower
+32801,Orlando,2026-12-25,52.3,44.8,Overcast
+32801,Orlando,2026-12-26,68.8,44.1,Sunny
